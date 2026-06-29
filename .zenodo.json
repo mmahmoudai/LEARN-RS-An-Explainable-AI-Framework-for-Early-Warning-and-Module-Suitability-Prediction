@@ -1,0 +1,30 @@
+{
+  "title": "LEARN-RS: An Explainable AI Framework for Early-Warning and Module-Suitability Prediction in LMS-Based Personalised Learning",
+  "description": "Code for the LEARN-RS framework: a leakage-safe, interpretable pipeline that builds learner profiles from the Open University Learning Analytics Dataset (OULAD) and trains an interpretable Decision Tree to predict module suitability and surface early-warning signals at a configurable cutoff day.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Helmy, AbdelMoniem",
+      "affiliation": "Faculty of Graduate Studies for Statistical Research, Cairo University, Cairo, Egypt"
+    },
+    {
+      "name": "Farsi, Mohammed",
+      "affiliation": "Taibah University, Yanbu, Saudi Arabia"
+    },
+    {
+      "name": "Mahmoud, Muhammad",
+      "affiliation": "Matrouh University, Matrouh, Egypt"
+    }
+  ],
+  "keywords": [
+    "explainable artificial intelligence",
+    "learning analytics",
+    "personalised learning",
+    "early-warning systems",
+    "learning management systems",
+    "educational data mining",
+    "interpretable machine learning",
+    "OULAD"
+  ]
+}

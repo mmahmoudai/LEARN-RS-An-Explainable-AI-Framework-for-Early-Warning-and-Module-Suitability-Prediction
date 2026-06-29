@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "LEARN-RS: An Explainable AI Framework for Early-Warning and Module-Suitability Prediction in LMS-Based Personalised Learning"
+type: software
+doi: 10.5281/zenodo.21041321
+authors:
+  - family-names: Helmy
+    given-names: AbdelMoniem
+    affiliation: "Faculty of Graduate Studies for Statistical Research, Cairo University, Cairo, Egypt"
+  - family-names: Farsi
+    given-names: Mohammed
+    affiliation: "Taibah University, Yanbu, Saudi Arabia"
+  - family-names: Mahmoud
+    given-names: Muhammad
+    affiliation: "Matrouh University, Matrouh, Egypt"
+license: MIT
+repository-code: "https://github.com/mmahmoudai/LEARN-RS-An-Explainable-AI-Framework-for-Early-Warning-and-Module-Suitability-Prediction"
+keywords:
+  - explainable artificial intelligence
+  - learning analytics
+  - early-warning systems
+  - learning management systems
+  - educational data mining
+  - interpretable machine learning
+preferred-citation:
+  type: article
+  title: "LEARN-RS: An Explainable AI Framework for Early-Warning and Module-Suitability Prediction in LMS-Based Personalised Learning"
+  authors:
+    - family-names: Helmy
+      given-names: AbdelMoniem
+    - family-names: Farsi
+      given-names: Mohammed
+    - family-names: Mahmoud
+      given-names: Muhammad
+  journal: "Information"
+  publisher: "MDPI"
+  year: 2026

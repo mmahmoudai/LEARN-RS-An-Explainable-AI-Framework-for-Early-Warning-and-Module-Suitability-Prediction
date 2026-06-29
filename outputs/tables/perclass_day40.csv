@@ -1,0 +1,5 @@
+class,precision,recall,f1
+not suitable,0.815,0.702,0.754
+suitable,0.712,0.821,0.762
+accuracy,0.758,0.758,0.758
+macro avg,0.758,0.758,0.758

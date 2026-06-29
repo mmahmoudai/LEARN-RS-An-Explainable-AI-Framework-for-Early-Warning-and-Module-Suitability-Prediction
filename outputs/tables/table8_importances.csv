@@ -1,0 +1,15 @@
+rank,label,importance
+1,Last click day (engagement recency),0.544
+2,Weighted assessment score,0.162
+3,Module GGG,0.053
+4,Mean assessment score,0.047
+5,Assessment-present indicator,0.036
+6,Assessments submitted (count),0.025
+7,Study-habit consistency,0.024
+8,Module BBB,0.017
+9,Highest education: Lower Than A Level,0.016
+10,On-time submission rate,0.01
+11,Active days,0.01
+12,Module FFF,0.008
+13,Module AAA,0.007
+14,total clicks,0.004

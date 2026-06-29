@@ -1,0 +1,265 @@
+{
+  "records": 32593,
+  "suitable": 15385,
+  "accuracy": 0.7584450648912343,
+  "macro_f1": 0.7583777538911339,
+  "top_feature": "Last click day (engagement recency)",
+  "top_importance": 0.544,
+  "ablation": [
+    {
+      "config": "A0",
+      "n": 11,
+      "acc": 0.61,
+      "macro_f1": 0.608
+    },
+    {
+      "config": "A1",
+      "n": 4,
+      "acc": 0.681,
+      "macro_f1": 0.68
+    },
+    {
+      "config": "A2",
+      "n": 10,
+      "acc": 0.703,
+      "macro_f1": 0.703
+    },
+    {
+      "config": "A3",
+      "n": 8,
+      "acc": 0.726,
+      "macro_f1": 0.726
+    },
+    {
+      "config": "A4",
+      "n": 21,
+      "acc": 0.729,
+      "macro_f1": 0.729
+    },
+    {
+      "config": "A5",
+      "n": 19,
+      "acc": 0.747,
+      "macro_f1": 0.747
+    },
+    {
+      "config": "A6",
+      "n": 14,
+      "acc": 0.707,
+      "macro_f1": 0.706
+    },
+    {
+      "config": "A7a",
+      "n": 29,
+      "acc": 0.758,
+      "macro_f1": 0.758
+    },
+    {
+      "config": "A7",
+      "n": 33,
+      "acc": 0.758,
+      "macro_f1": 0.758
+    },
+    {
+      "config": "A8",
+      "n": 34,
+      "acc": 0.759,
+      "macro_f1": 0.759
+    }
+  ],
+  "cutoff": [
+    {
+      "cutoff": "day20",
+      "acc": 0.713,
+      "macro_f1": 0.713,
+      "roc_auc": 0.791
+    },
+    {
+      "cutoff": "day40",
+      "acc": 0.758,
+      "macro_f1": 0.758,
+      "roc_auc": 0.84
+    },
+    {
+      "cutoff": "day60",
+      "acc": 0.795,
+      "macro_f1": 0.794,
+      "roc_auc": 0.872
+    },
+    {
+      "cutoff": "full",
+      "acc": 0.941,
+      "macro_f1": 0.941,
+      "roc_auc": 0.979
+    }
+  ],
+  "stability": {
+    "most_common_root": "last_click_day",
+    "root_frequency": "100/100",
+    "oob_macro_f1_mean": 0.7511089173705954,
+    "oob_macro_f1_sd": 0.004592538173388691,
+    "avg_tree_depth": 8.0
+  },
+  "fairness": [
+    {
+      "Attribute": "Gender",
+      "Groups": 2,
+      "acc_gap": 0.026,
+      "macro_f1_gap": 0.027,
+      "parity_gap": 0.042,
+      "eq_opp_gap": 0.001
+    },
+    {
+      "Attribute": "Disability",
+      "Groups": 2,
+      "acc_gap": 0.026,
+      "macro_f1_gap": 0.03,
+      "parity_gap": 0.064,
+      "eq_opp_gap": 0.032
+    },
+    {
+      "Attribute": "Age band",
+      "Groups": 3,
+      "acc_gap": 0.045,
+      "macro_f1_gap": 0.024,
+      "parity_gap": 0.174,
+      "eq_opp_gap": 0.096
+    },
+    {
+      "Attribute": "IMD band",
+      "Groups": 10,
+      "acc_gap": 0.037,
+      "macro_f1_gap": 0.036,
+      "parity_gap": 0.19,
+      "eq_opp_gap": 0.089
+    },
+    {
+      "Attribute": "Highest education",
+      "Groups": 5,
+      "acc_gap": 0.02,
+      "macro_f1_gap": 0.049,
+      "parity_gap": 0.313,
+      "eq_opp_gap": 0.105
+    },
+    {
+      "Attribute": "Region",
+      "Groups": 13,
+      "acc_gap": 0.041,
+      "macro_f1_gap": 0.049,
+      "parity_gap": 0.152,
+      "eq_opp_gap": 0.082
+    }
+  ],
+  "repeated": [
+    {
+      "Model": "Logistic Regression",
+      "mean": 0.777,
+      "sd": 0.004,
+      "ci_low": 0.77,
+      "ci_high": 0.785
+    },
+    {
+      "Model": "Decision Tree (LEARN-RS)",
+      "mean": 0.759,
+      "sd": 0.007,
+      "ci_low": 0.745,
+      "ci_high": 0.772
+    },
+    {
+      "Model": "Random Forest",
+      "mean": 0.773,
+      "sd": 0.005,
+      "ci_low": 0.763,
+      "ci_high": 0.783
+    },
+    {
+      "Model": "Gradient Boosting",
+      "mean": 0.776,
+      "sd": 0.005,
+      "ci_low": 0.767,
+      "ci_high": 0.785
+    }
+  ],
+  "nadeau_bengio": {
+    "mean_diff": 0.01740277755192865,
+    "t": 6.923469198596767,
+    "dof": 14,
+    "p_value": 7.055158853957274e-06,
+    "ci_low": 0.012011658655390323,
+    "ci_high": 0.022793896448466976
+  },
+  "model_comparison": [
+    {
+      "Model": "Majority Class",
+      "strat_acc": 0.528,
+      "strat_f1": 0.346,
+      "strat_auc": 0.5,
+      "learner_f1": 0.346,
+      "module_f1": 0.323,
+      "module_auc": 0.5
+    },
+    {
+      "Model": "Logistic Regression",
+      "strat_acc": 0.777,
+      "strat_f1": 0.777,
+      "strat_auc": 0.861,
+      "learner_f1": 0.777,
+      "module_f1": 0.681,
+      "module_auc": 0.823
+    },
+    {
+      "Model": "Gaussian NB",
+      "strat_acc": 0.718,
+      "strat_f1": 0.716,
+      "strat_auc": 0.796,
+      "learner_f1": 0.716,
+      "module_f1": 0.652,
+      "module_auc": 0.786
+    },
+    {
+      "Model": "Decision Tree (LEARN-RS)",
+      "strat_acc": 0.758,
+      "strat_f1": 0.758,
+      "strat_auc": 0.84,
+      "learner_f1": 0.756,
+      "module_f1": 0.668,
+      "module_auc": 0.788
+    },
+    {
+      "Model": "Random Forest",
+      "strat_acc": 0.773,
+      "strat_f1": 0.773,
+      "strat_auc": 0.857,
+      "learner_f1": 0.774,
+      "module_f1": 0.675,
+      "module_auc": 0.816
+    },
+    {
+      "Model": "Gradient Boosting",
+      "strat_acc": 0.776,
+      "strat_f1": 0.776,
+      "strat_auc": 0.862,
+      "learner_f1": 0.775,
+      "module_f1": 0.679,
+      "module_auc": 0.82
+    },
+    {
+      "Model": "SVM (RBF)",
+      "strat_acc": 0.778,
+      "strat_f1": 0.778,
+      "strat_auc": 0.857,
+      "learner_f1": 0.778,
+      "module_f1": 0.684,
+      "module_auc": 0.801
+    },
+    {
+      "Model": "MLP",
+      "strat_acc": 0.717,
+      "strat_f1": 0.716,
+      "strat_auc": 0.802,
+      "learner_f1": 0.72,
+      "module_f1": 0.635,
+      "module_auc": 0.734
+    }
+  ]
+}

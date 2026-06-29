@@ -1,0 +1,9 @@
+Model,strat_acc,strat_f1,strat_auc,learner_f1,module_f1,module_auc
+Majority Class,0.528,0.346,0.5,0.346,0.323,0.5
+Logistic Regression,0.777,0.777,0.861,0.777,0.681,0.823
+Gaussian NB,0.718,0.716,0.796,0.716,0.652,0.786
+Decision Tree (LEARN-RS),0.758,0.758,0.84,0.756,0.668,0.788
+Random Forest,0.773,0.773,0.857,0.774,0.675,0.816
+Gradient Boosting,0.776,0.776,0.862,0.775,0.679,0.82
+SVM (RBF),0.778,0.778,0.857,0.778,0.684,0.801
+MLP,0.717,0.716,0.802,0.72,0.635,0.734
