@@ -6,7 +6,7 @@ Code for the paper:
 
 > **LEARN-RS: An Explainable AI Framework for Early-Warning and
 > Module-Suitability Prediction in LMS-Based Personalised Learning**
-> AbdelMoniem Helmy, Mohammed Farsi, Muhammad Mahmoud — *Information* (MDPI), 2026.
+> AbdelMoniem Helmy, Mohammed Farsi, Muhammad Mahmoud, 2026 (manuscript under review).
 
 LEARN-RS builds leakage-safe learner profiles from the Open University Learning
 Analytics Dataset (OULAD) — demographics, virtual-learning-environment activity,
@@ -76,12 +76,11 @@ The archived software release is on Zenodo: **https://doi.org/10.5281/zenodo.210
 To cite the paper:
 
 ```bibtex
-@article{helmy2026learnrs,
-  title   = {LEARN-RS: An Explainable AI Framework for Early-Warning and
-             Module-Suitability Prediction in LMS-Based Personalised Learning},
-  author  = {Helmy, AbdelMoniem and Farsi, Mohammed and Mahmoud, Muhammad},
-  journal = {Information},
-  year    = {2026},
-  publisher = {MDPI}
+@unpublished{helmy2026learnrs,
+  title  = {LEARN-RS: An Explainable AI Framework for Early-Warning and
+            Module-Suitability Prediction in LMS-Based Personalised Learning},
+  author = {Helmy, AbdelMoniem and Farsi, Mohammed and Mahmoud, Muhammad},
+  year   = {2026},
+  note   = {Manuscript under review}
 }
 ```
