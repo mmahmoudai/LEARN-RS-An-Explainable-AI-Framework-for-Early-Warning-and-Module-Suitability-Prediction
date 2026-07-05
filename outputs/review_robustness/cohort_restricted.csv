@@ -1,0 +1,4 @@
+cutoff,n_excluded,excluded_withdrawn_share,n,suitable_rate,acc,macro_f1,roc_auc,majority_macro_f1
+20,4680,0.998,27913,0.551,0.675,0.667,0.727,0.355
+40,5532,0.999,27061,0.569,0.708,0.697,0.766,0.362
+60,6232,0.999,26361,0.584,0.747,0.734,0.801,0.369

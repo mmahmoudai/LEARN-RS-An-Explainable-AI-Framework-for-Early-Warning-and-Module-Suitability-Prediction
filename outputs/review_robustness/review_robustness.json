@@ -1,0 +1,116 @@
+{
+  "note": "Additive robustness analyses; the published headline values are unchanged. Same pipeline, seed 42, selected day-40 DT, stratified 5-fold aggregated out-of-fold predictions.",
+  "R0_same_run_reference_full_cohort": [
+    {
+      "cutoff": 20,
+      "n": 32593,
+      "suitable_rate": 0.472,
+      "acc": 0.713,
+      "macro_f1": 0.713,
+      "roc_auc": 0.791,
+      "majority_macro_f1": 0.346
+    },
+    {
+      "cutoff": 40,
+      "n": 32593,
+      "suitable_rate": 0.472,
+      "acc": 0.758,
+      "macro_f1": 0.758,
+      "roc_auc": 0.84,
+      "majority_macro_f1": 0.346
+    },
+    {
+      "cutoff": 60,
+      "n": 32593,
+      "suitable_rate": 0.472,
+      "acc": 0.795,
+      "macro_f1": 0.794,
+      "roc_auc": 0.872,
+      "majority_macro_f1": 0.346
+    }
+  ],
+  "R1_cohort_restricted": [
+    {
+      "cutoff": 20,
+      "n_excluded": 4680,
+      "excluded_withdrawn_share": 0.998,
+      "n": 27913,
+      "suitable_rate": 0.551,
+      "acc": 0.675,
+      "macro_f1": 0.667,
+      "roc_auc": 0.727,
+      "majority_macro_f1": 0.355
+    },
+    {
+      "cutoff": 40,
+      "n_excluded": 5532,
+      "excluded_withdrawn_share": 0.999,
+      "n": 27061,
+      "suitable_rate": 0.569,
+      "acc": 0.708,
+      "macro_f1": 0.697,
+      "roc_auc": 0.766,
+      "majority_macro_f1": 0.362
+    },
+    {
+      "cutoff": 60,
+      "n_excluded": 6232,
+      "excluded_withdrawn_share": 0.999,
+      "n": 26361,
+      "suitable_rate": 0.584,
+      "acc": 0.747,
+      "macro_f1": 0.734,
+      "roc_auc": 0.801,
+      "majority_macro_f1": 0.369
+    }
+  ],
+  "R2_outcome_separated_day40": {
+    "full_cohort": {
+      "Withdrawn": {
+        "n": 10156,
+        "recall_not_suitable": 0.782
+      },
+      "Fail": {
+        "n": 7052,
+        "recall_not_suitable": 0.588
+      },
+      "NotSuitable_overall": {
+        "n": 17208,
+        "recall": 0.702
+      }
+    },
+    "restricted_cohort_future_only": {
+      "Withdrawn": {
+        "n": 4632,
+        "recall_not_suitable": 0.582
+      },
+      "Fail": {
+        "n": 7044,
+        "recall_not_suitable": 0.608
+      },
+      "NotSuitable_overall": {
+        "n": 11676,
+        "recall": 0.598
+      }
+    }
+  },
+  "R3_no_demographics_day40": {
+    "feature_count": 22,
+    "full_cohort": {
+      "n": 32593,
+      "suitable_rate": 0.472,
+      "acc": 0.74,
+      "macro_f1": 0.74,
+      "roc_auc": 0.821,
+      "majority_macro_f1": 0.346
+    },
+    "restricted_cohort": {
+      "n": 27061,
+      "suitable_rate": 0.569,
+      "acc": 0.695,
+      "macro_f1": 0.679,
+      "roc_auc": 0.751,
+      "majority_macro_f1": 0.362
+    }
+  }
+}
